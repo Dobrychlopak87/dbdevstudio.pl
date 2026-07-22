@@ -1,0 +1,2 @@
+# dbdevstudio.pl
+Budowa manus
